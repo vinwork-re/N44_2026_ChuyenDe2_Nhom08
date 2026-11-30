@@ -1,4 +1,4 @@
-# BÀI TẬP TỐI ƯU HÓA: VRPTW BẰNG THUẬT TOÁN TIẾN HÓA (GA vs DPSO)
+VRPTW BẰNG THUẬT TOÁN TIẾN HÓA (GA vs DPSO)
 
 Gói mã nguồn giải bài toán định tuyến xe giao hàng có ràng buộc tải trọng và khung thời gian (VRPTW, NP-hard) bằng 2 thuật toán tiến hóa cùng viết bằng Python:
 1. **Genetic Algorithm (GA)**: giant tour + Greedy Split, Tournament Selection, Order Crossover (OX), Swap/Inversion Mutation, Elitism.
