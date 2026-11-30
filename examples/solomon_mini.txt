@@ -1,0 +1,20 @@
+DEMO-SOLOMON-FORMAT
+
+VEHICLE
+NUMBER     CAPACITY
+  4         100
+
+CUSTOMER
+CUST NO.  XCOORD.   YCOORD.    DEMAND   READY TIME  DUE DATE   SERVICE   TIME
+
+    0      35         35          0          0        230          0
+    1      25          65          25          50         102          10
+    2       8           9          16         105         148          10
+    3      42           8           6          91         137          10
+    4      10          32          12          78         120          10
+    5      10          40          23          79         120          10
+    6      12          65          25          65         125          10
+    7      42          65          23          37          95          10
+    8      30           8          22          55          96          10
+    9      59          13           9          69         122          10
+   10      39          12          22          96         145          10

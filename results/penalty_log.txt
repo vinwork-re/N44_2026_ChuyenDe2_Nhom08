@@ -1,0 +1,14 @@
+A GA {'mean': 712.5, 'std': 15.57, 'best': 700.46, 'worst': 748.18, 'dist': 519.92, 'veh': 5.0, 'late_cnt': 1.0, 'late_sum': 3.85, 'cap': 0.0, 'zero_viol': 0.0, 'time': 197.85}
+A DPSO {'mean': 719.07, 'std': 18.64, 'best': 700.46, 'worst': 768.21, 'dist': 526.48, 'veh': 5.0, 'late_cnt': 1.0, 'late_sum': 3.85, 'cap': 0.0, 'zero_viol': 0.0, 'time': 194.99}
+B 1 GA greedy {'mean': 508.66, 'std': 18.0, 'best': 475.29, 'worst': 539.3, 'dist': 508.66, 'veh': 4.67, 'late_cnt': 0.0, 'late_sum': 0.0, 'cap': 0.0, 'zero_viol': 1.0, 'time': 181.9}
+B 1 DPSO greedy {'mean': 518.71, 'std': 13.89, 'best': 475.29, 'worst': 538.75, 'dist': 518.71, 'veh': 4.9, 'late_cnt': 0.0, 'late_sum': 0.0, 'cap': 0.0, 'zero_viol': 1.0, 'time': 186.86}
+B 1 GA capacity {'mean': 762.78, 'std': 279.4, 'best': 475.29, 'worst': 1579.15, 'dist': 523.34, 'veh': 4.0, 'late_cnt': 1.23, 'late_sum': 4.79, 'cap': 0.0, 'zero_viol': 0.17, 'time': 133.89}
+B 1 DPSO capacity {'mean': 606.55, 'std': 85.09, 'best': 475.29, 'worst': 826.65, 'dist': 521.26, 'veh': 4.0, 'late_cnt': 0.8, 'late_sum': 1.71, 'cap': 0.0, 'zero_viol': 0.27, 'time': 132.4}
+B 3 GA greedy {'mean': 598.79, 'std': 65.61, 'best': 551.07, 'worst': 803.95, 'dist': 578.79, 'veh': 5.1, 'late_cnt': 0.0, 'late_sum': 0.0, 'cap': 0.0, 'zero_viol': 1.0, 'time': 215.85}
+B 3 DPSO greedy {'mean': 662.38, 'std': 97.15, 'best': 549.65, 'worst': 806.15, 'dist': 589.05, 'veh': 5.37, 'late_cnt': 0.0, 'late_sum': 0.0, 'cap': 0.0, 'zero_viol': 1.0, 'time': 222.27}
+B 3 GA capacity {'mean': 636.01, 'std': 93.17, 'best': 553.32, 'worst': 922.7, 'dist': 602.42, 'veh': 5.17, 'late_cnt': 0.03, 'late_sum': 0.01, 'cap': 0.0, 'zero_viol': 0.97, 'time': 143.85}
+B 3 DPSO capacity {'mean': 650.59, 'std': 81.3, 'best': 553.32, 'worst': 843.08, 'dist': 615.81, 'veh': 5.17, 'late_cnt': 0.03, 'late_sum': 0.03, 'cap': 0.0, 'zero_viol': 0.97, 'time': 143.9}
+B 4 GA greedy {'mean': 627.88, 'std': 26.54, 'best': 592.04, 'worst': 682.51, 'dist': 627.88, 'veh': 5.9, 'late_cnt': 0.0, 'late_sum': 0.0, 'cap': 0.0, 'zero_viol': 1.0, 'time': 251.06}
+B 4 DPSO greedy {'mean': 697.4, 'std': 87.22, 'best': 573.46, 'worst': 1032.22, 'dist': 684.07, 'veh': 6.03, 'late_cnt': 0.0, 'late_sum': 0.0, 'cap': 0.0, 'zero_viol': 1.0, 'time': 278.17}
+B 4 GA capacity {'mean': 1614.96, 'std': 879.15, 'best': 694.72, 'worst': 3599.57, 'dist': 764.37, 'veh': 5.0, 'late_cnt': 1.4, 'late_sum': 17.01, 'cap': 0.0, 'zero_viol': 0.23, 'time': 180.59}
+B 4 DPSO capacity {'mean': 2573.01, 'std': 2227.25, 'best': 686.44, 'worst': 10017.97, 'dist': 767.73, 'veh': 5.0, 'late_cnt': 2.17, 'late_sum': 36.11, 'cap': 0.0, 'zero_viol': 0.1, 'time': 189.2}
